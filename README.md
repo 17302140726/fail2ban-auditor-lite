@@ -43,7 +43,7 @@ RESULT: 8 findings (2 HIGH), exit 1
 
 ## 与完整版的差距
 
-完整版 **Fail2Ban Auditor** 额外包含（路线图）：
+完整版 **[Fail2Ban Auditor](https://qiliang.gumroad.com/l/edapr)** 额外包含：
 
 | 能力 | lite | 完整版 |
 |---|---|---|
@@ -55,14 +55,14 @@ RESULT: 8 findings (2 HIGH), exit 1
 | `--json` 结构化输出 | — | ✅ |
 | 自检断言 | 13 | 40+ |
 
-👉 [Fail2Ban Auditor — $19](https://qiliang.gumroad.com)
-（上架后此处将更新为直链；一次购买，永久使用，离线运行，无订阅无遥测）
+👉 [Fail2Ban Auditor — $19](https://qiliang.gumroad.com/l/edapr)
+（一次购买，永久使用，离线运行，无订阅无遥测）
 
 ## 同类工具（同店在售）
 
-- [SSH Hardening Auditor](https://qiliang.gumroad.com) — sshd_config 配置面
-- [Auth Log Auditor](https://qiliang.gumroad.com) — 谁在爆破我、有没有人真登进来
-- [User Account Auditor](https://qiliang.gumroad.com) — 有几个账户、谁能 sudo
+- [SSH Hardening Auditor](https://qiliang.gumroad.com/l/uiegnp) — sshd_config 配置面
+- [Auth Log Auditor](https://qiliang.gumroad.com/l/iuawe) — 谁在爆破我、有没有人真登进来
+- [User Account Auditor](https://qiliang.gumroad.com/l/kbescr) — 有几个账户、谁能 sudo
 
 fail2ban 是**防护**，Auth Log Auditor 是**审计报告**——封了 1000 个 IP
 你不知道谁在打、打成了没有。两个一起用。
